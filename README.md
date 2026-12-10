@@ -11,7 +11,8 @@ conclusion.
 
 
 URL-Link to the streamlit app (public): https://goingconcern.streamlit.app
-
+API-Key: The API Key is included in .streamlit/secrets.toml (only in this submission)
+Python-Version used: Python 3.14
 
 ---
 
@@ -58,6 +59,25 @@ source .venv/bin/activate         # 2. activate it (every time)
 pip install -r requirements.txt   # 3. install the packages (only once)
 streamlit run app.py              # 4. start the app
 ```
+
+## Setup (Windows, Python 3.14)
+```powershell
+py -3.14 -m venv .venv            # 1. create a virtual environment (only once)
+.venv\Scripts\activate            # 2. activate it
+pip install -r requirements.txt   # 3. install the packages (only once)
+streamlit run app.py              # 4. start the app
+```
+If step 2 shows an error about "running scripts is disabled", run this once and repeat step 2:
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+```
+
+The app opens in the browser at http://localhost:8501. Stop it with **Ctrl + C**.
+
+**API key:** included in `.streamlit/secrets.toml` (only in this submission, not on GitHub).
+Without a key, all features except "Upload with AI" still work.
+
+
 
 ### Machine learning model
 
