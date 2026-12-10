@@ -12,7 +12,7 @@ conclusion.
 
 URL-Link to the streamlit app (public): https://goingconcern.streamlit.app
 API-Key: The API Key is included in .streamlit/secrets.toml (only in this submission)
-Python-Version used: 3.14
+Python-Version used: Python 3.14
 
 Group Members: Juled Jahiji, Franco Beggiato, Nicole Giger, Maiara Bucher, Zehra Neziri
 ---
