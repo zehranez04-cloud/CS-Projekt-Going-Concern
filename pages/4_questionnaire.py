@@ -6,7 +6,7 @@
 # The answers are saved in st.session_state.answers and used again in the overall assessment on page 7.
 
 # Use of generative AI:
-# - Code: parts of the code in this file were written with the help of Claude (Anthropic). We reviewed, tested and adjusted them.
+# - Code: parts of the code in this file were written with the help of Claude Opus 5.5 (Anthropic). We reviewed, tested and adjusted them.
 # - Comments: Claude was used as support for writing the comments and making sure that the structure fits.
 
 import streamlit as st

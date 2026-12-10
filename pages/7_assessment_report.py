@@ -2,7 +2,7 @@
 # risk, records the auditor's conclusion (ISA 570.17-23) and documents everything as PDF and audit file.
 # The app proposes, the auditor decides (professional judgement).
 # Use of generative AI:
-# - Code: parts of the code in this file were written with the help of Claude (Anthropic). We reviewed, tested and adjusted them.
+# - Code: parts of the code in this file were written with the help of Claude Opus 5.5 (Anthropic). We reviewed, tested and adjusted them.
 # - Comments: Claude was used as support for writing the comments and making sure that the structure fits.
 
 import plotly.graph_objects as go

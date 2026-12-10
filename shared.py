@@ -17,7 +17,7 @@ Keys in st.session_state:
 # Link between the pages and the logic/ files: holds the session state, loads samples and
 # saved engagements, and provides the cards and buttons that look the same on every page.
 # Use of generative AI:
-# - Code: parts of the code in this file were written with the help of Claude (Anthropic). We reviewed, tested and adjusted them.
+# - Code: parts of the code in this file were written with the help of Claude Opus 5.5 (Anthropic). We reviewed, tested and adjusted them.
 # - Comments: Claude was used as support for writing the comments and making sure that the structure fits.
 
 import streamlit as st

@@ -8,7 +8,7 @@ can be computed exactly from our standardised financial statements.
 # Training, saving and prediction of the bankruptcy model. Used on page 6 and, via shared.ml_score,
 # in the overall assessment (page 7) and the PDF.
 # Use of generative AI:
-# - Code: parts of the code in this file were written with the help of Claude (Anthropic). We reviewed, tested and adjusted them.
+# - Code: parts of the code in this file were written with the help of Claude Opus 5.5 (Anthropic). We reviewed, tested and adjusted them.
 # - Comments: Claude was used as support for writing the comments and making sure that the structure fits.
 
 import glob
