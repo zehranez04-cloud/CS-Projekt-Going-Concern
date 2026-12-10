@@ -9,6 +9,10 @@ checklists, liquidity plans and documentation are usually spread over several sp
 **Solution:** one app that guides the auditor from the uploaded annual report to a documented
 conclusion.
 
+
+URL-Link to the streamlit app (public): https://goingconcern.streamlit.app
+
+
 ---
 
 ## Folder structure 
@@ -94,7 +98,7 @@ UCI Machine Learning Repository. https://doi.org/10.24432/C5F600 (licence CC BY 
 
 **Main** = main contributor · Contributor = contributor · Supporting = supporting role · – = no contribution
 
-**Use of generative AI** – answer in the video: Which tools did we use? For which parts?
+**Use of generative AI** – answered in the video: Which tools did we use? For which parts?
 What did we change or write ourselves? How did we check the AI output? What did we learn?
 
 ## Limitations
